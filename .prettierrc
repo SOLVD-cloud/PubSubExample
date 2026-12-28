@@ -14,7 +14,7 @@
     },
     {
       "files": "*.xml",
-      "options": { "parser": "xml", "xmlWhitespaceSensitivity": "ignore" }
+      "options": { "parser": "xml", "xmlWhitespaceSensitivity": "strict", "embeddedLanguageFormatting": "off" }
     }
   ]
 }
